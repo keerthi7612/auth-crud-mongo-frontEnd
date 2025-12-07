@@ -57,6 +57,10 @@ const Register = () => {
     setSuccess("Registered Successfully!");
     setError("");
     setForm({ name: "", email: "", phone: "", password: "" });
+
+    setTimeout(() => {
+      navigate("/login");
+    }, 1500);
   };
 
   return (

@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { globalStyles as style } from "../styles/theme";
 import { useAuth } from "../context/AuthContext";
-import { saveBook } from "../utils/bookStorage";
+import { saveBook, getBooks } from "../utils/bookStorage";
 import AlertMessage from "../components/AlertMessage";
 
 const AddBook = () => {
@@ -51,6 +51,14 @@ const AddBook = () => {
       setError("");
     }
   };
+  const isDuplicateBook = (bookName) => {
+    const allBooks = getBooks();
+    return allBooks.some(
+      (book) =>
+        book.bookName.toLowerCase() === bookName.toLowerCase() &&
+        book.userEmail === user.email
+    );
+  };
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -62,6 +70,10 @@ const AddBook = () => {
 
     if (bookName.trim().length < 3) {
       return setError("Book name must be at least 3 characters");
+    }
+
+    if (isDuplicateBook(bookName.trim())) {
+      return setError("You already have a book with this name");
     }
     const book = {
       id: Date.now().toString(),
@@ -82,7 +94,7 @@ const AddBook = () => {
 
     setTimeout(() => {
       navigate("/books");
-    }, 1500);
+    }, 1000);
   };
 
   const removeImage = () => {
