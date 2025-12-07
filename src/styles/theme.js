@@ -1,0 +1,90 @@
+export const colors = {
+  background: "#FFEACD",
+  card: "#FFD6D6",
+  input: "#FFBABA",
+  button: "#FF7F7F",
+  textDark: "#333",
+  textLight: "#fff",
+};
+
+export const globalStyles = {
+  container: {
+    minHeight: "100vh",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: colors.background,
+    fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
+  },
+  card: {
+    backgroundColor: colors.card,
+    padding: "30px",
+    borderRadius: "12px",
+    boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
+    width: "100%",
+    maxWidth: "400px",
+  },
+  input: {
+    padding: "12px",
+    marginBottom: "15px",
+    borderRadius: "8px",
+    border: "1px solid #ccc",
+    fontSize: "16px",
+    width: "100%",
+    boxSizing: "border-box",
+  },
+  button: {
+    padding: "12px",
+    backgroundColor: colors.button,
+    color: colors.textLight,
+    border: "none",
+    borderRadius: "8px",
+    cursor: "pointer",
+    fontSize: "16px",
+    width: "100%",
+  },
+  error: {
+    color: "red",
+    marginBottom: "15px",
+    textAlign: "center",
+  },
+  heading: {
+    textAlign: "center",
+    marginBottom: "20px",
+    color: colors.textDark,
+  },
+  nav: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    padding: "1rem 2rem",
+    backgroundColor: "#f87171", // soft red
+    color: "#fff",
+  },
+  logo: {
+    fontWeight: "bold",
+    fontSize: "1.5rem",
+  },
+  navLinks: {
+    display: "flex",
+    gap: "1rem",
+    alignItems: "center",
+  },
+  link: {
+    textDecoration: "none",
+    color: "#fff",
+    fontWeight: "500",
+    padding: "0.3rem 0.6rem",
+    borderRadius: "5px",
+    transition: "background 0.3s",
+  },
+  logoutBtn: {
+    padding: "0.3rem 0.6rem",
+    borderRadius: "5px",
+    border: "none",
+    cursor: "pointer",
+    backgroundColor: "#fff",
+    color: "#f87171",
+    fontWeight: "500",
+  },
+};

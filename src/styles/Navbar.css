@@ -1,0 +1,37 @@
+/* Navbar.css */
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem; /* adjust as needed */
+  background-color: var(--primary-color); /* use your theme primary color */
+}
+
+/* Brand/Logo */
+.navbar .brand {
+  color: var(--text-color);
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+/* Navbar links container */
+.navbar .nav-links {
+  display: flex;
+  gap: 1.5rem; /* spacing between links */
+}
+
+/* Navbar link styles */
+.navbar .nav-links a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for links */
+.navbar .nav-links a:hover {
+  color: var(--hover-color);
+}
